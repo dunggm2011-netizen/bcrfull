@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: bcr-api
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: BCR_USER
+        value: duy11912
+      - key: BCR_PASS
+        value: duy11912
+      - key: BCR_GAME
+        value: ae
+      - key: CACHE_MS
+        value: "5000"
